@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Allow: /app-ads.txt
+
+Sitemap: https://gaon-apps.github.io/sitemap.xml

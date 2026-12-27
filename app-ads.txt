@@ -1,0 +1,3 @@
+# AdMob app-ads.txt
+# 아래 {{ADMOB_PUBLISHER_ID}}를 실제 Google AdMob 게시자 ID(pub-xxxxxxxxxxxxxxxx)로 교체하세요.
+google.com, {{ADMOB_PUBLISHER_ID}}, DIRECT, f08c47fec0942fa0
